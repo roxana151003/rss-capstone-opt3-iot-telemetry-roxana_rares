@@ -1,0 +1,10 @@
+{"application_anomaly": false, "device": "sensor-A", "sent_at": 1797405455.935, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797405455.949}
+{"application_anomaly": false, "device": "sensor-A", "sent_at": 1797405456.363, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797405456.367}
+{"application_anomaly": false, "device": "sensor-A", "sent_at": 1797405456.771, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797405456.805}
+{"application_anomaly": false, "device": "sensor-A", "sent_at": 1797405457.172, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797405457.191}
+{"application_anomaly": false, "device": "sensor-A", "sent_at": 1797405457.573, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797405457.583}
+{"application_anomaly": false, "device": "sensor-B", "sent_at": 1797405464.379, "seq": 1, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797405464.398}
+{"application_anomaly": false, "device": "sensor-B", "sent_at": 1797405464.788, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797405464.792}
+{"application_anomaly": false, "device": "sensor-B", "sent_at": 1797405465.19, "seq": 3, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797405465.195}
+{"application_anomaly": false, "device": "sensor-B", "sent_at": 1797405465.591, "seq": 4, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797405465.595}
+{"application_anomaly": false, "device": "sensor-B", "sent_at": 1797405466.004, "seq": 5, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797405466.009}
