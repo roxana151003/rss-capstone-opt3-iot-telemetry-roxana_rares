@@ -1,0 +1,23 @@
+{"accepted": false, "device": "sensor-A", "reason": "missing tag", "sent_at": 1797526385.535, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526385.542}
+{"accepted": false, "device": "sensor-A", "reason": "missing tag", "sent_at": 1797526385.939, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526385.944}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797526399.082, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526399.087}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797526399.484, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526399.502}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797526399.886, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526399.898}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797526400.292, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526400.314}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797526400.695, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526400.705}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "reason": "ok", "sent_at": 1797526407.274, "seq": 1, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797526407.307}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "reason": "ok", "sent_at": 1797526407.675, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797526407.681}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "reason": "ok", "sent_at": 1797526408.08, "seq": 3, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797526408.097}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "reason": "ok", "sent_at": 1797526408.495, "seq": 4, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797526408.519}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "reason": "ok", "sent_at": 1797526408.905, "seq": 5, "src_ip": "10.0.0.3", "temp_c": 24.0, "ts": 1797526408.936}
+{"accepted": false, "device": "sensor-A", "reason": "missing tag", "sent_at": 1797526418.325, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526418.356}
+{"accepted": false, "device": "sensor-A", "reason": "bad tag", "sent_at": 1797526425.623, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526425.628}
+{"accepted": false, "device": "sensor-X", "reason": "unknown device", "sent_at": 1797526437.555, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526437.559}
+{"accepted": false, "device": "sensor-A", "reason": "replay or old seq", "sent_at": 1797526451.65, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526451.655}
+{"accepted": false, "device": "sensor-A", "reason": "replay or old seq", "sent_at": 1797526452.05, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526452.057}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797526494.2, "seq": 6, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526494.21}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797526494.601, "seq": 7, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526494.621}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797526495.01, "seq": 8, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797526495.023}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797527653.779, "seq": 9, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797527653.785}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797527654.182, "seq": 10, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797527654.207}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "reason": "ok", "sent_at": 1797527654.591, "seq": 11, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797527654.609}

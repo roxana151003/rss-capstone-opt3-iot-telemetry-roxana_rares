@@ -1,0 +1,10 @@
+valid sensor-A    PASS  got(accepted=True, ok)  expected(accepted=True, ok)
+valid sensor-B    PASS  got(accepted=True, ok)  expected(accepted=True, ok)
+changed reading   PASS  got(accepted=False, bad tag)  expected(accepted=False, bad tag)
+wrong key         PASS  got(accepted=False, bad tag)  expected(accepted=False, bad tag)
+missing tag       PASS  got(accepted=False, missing tag)  expected(accepted=False, missing tag)
+first message     PASS  got(accepted=True, ok)  expected(accepted=True, ok)
+replayed message  PASS  got(accepted=False, replay or old seq)  expected(accepted=False, replay or old seq)
+old timestamp     PASS  got(accepted=False, stale timestamp)  expected(accepted=False, stale timestamp)
+
+ALL PASS
