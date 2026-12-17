@@ -1,0 +1,6 @@
+message size without tag: 75 bytes
+message size with tag   : 150 bytes
+added by the tag        : 75 bytes
+sign time per message   : 6.68 us
+verify time per message : 7.96 us
+(averaged over 200000 runs)
